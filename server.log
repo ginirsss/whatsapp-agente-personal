@@ -1,0 +1,6 @@
+Servidor escuchando en puerto 3000
+WhatsApp listo: false | Claude listo: false
+[webhook] verificacion OK
+[in] 56912345678: hola, quiero que me recuerdes algo mañana
+[out] -> 56912345678: [modo prueba, sin ANTHROPIC_API_KEY] recibi: "hola, quiero que me recuerdes algo mañana"
+[modo prueba, sin credenciales de WhatsApp] no se envio, solo se simula: "[modo prueba, sin ANTHROPIC_API_KEY] recibi: "hola, quiero que me recuerdes algo mañana""
